@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <title>Formulário de contrato</title>
+</head>
+<body>
+  <header>
+    <h1>Formulário de contrato </h1>
+  </header>
+  <main>
+      <form id="form">
+    <div class="mb-3">
+      <label for="disabledTextInput" class="form-label" >Nome</label>
+      <input type="text" id="disabledTextInput" class="form-control" name="nome" placeholder="Digite seu nome aqui">
+    </div>
+    <div class="mb-3">
+      <label for="disabledSelect" class="form-label">Email</label>
+      <input type="text" id="disabledTextInput" class="form-control" name="email" placeholder="Digite seu email aqui">
+    </div>
+      <div>
+        <label class="form-label"> <textarea name="texto" type="text" id="mensagem" placeholder=" Digite sua mensagem aqui"></textarea>
+        </label>
+    </div>
+    <button type="submit" class="btn btn-primary botao">Enviar</button>
+    <p id="mensagem">clique no botão para enviar o formulario</p>
+</form>
+
+  </main>
+</body>
+<script src="scrypt.js"></script>
+</html>
